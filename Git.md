@@ -1,0 +1,1 @@
+[Тренажер по работе с Git](https://learngitbranching.js.org/?locale=ru_RU)
