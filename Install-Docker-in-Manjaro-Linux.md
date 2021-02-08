@@ -1,1 +1,0 @@
-https://linuxconfig.org/manjaro-linux-docker-installation#h1-install-docker
