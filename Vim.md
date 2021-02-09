@@ -5,7 +5,7 @@
 
 `docker run -it freedomben/pacvim 4 n`
 
-> 1 - номер уровня (от 0 до 9)
+> 4 - номер уровня (от 0 до 9)
 
 > n - сложность (n - normal, h - hard)
 
