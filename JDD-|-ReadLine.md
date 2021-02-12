@@ -109,4 +109,5 @@ This is Hauser.
 
 
 Осталось только запрограммировать!
+
 [[images/happy_coder.gif]]
