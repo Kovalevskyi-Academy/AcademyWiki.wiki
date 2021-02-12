@@ -94,7 +94,38 @@ while (bufferedReader.hasNext()) {
 ```
 
 ## Один из возможных подходов к решению
-TODO
+
+Скелет нашего класса StdBufferedReader выглядит следующим образом:
+
+```Java
+public class StdBufferedReader implements Closeable {
+  
+    public StdBufferedReader(Reader reader, int bufferSize) {}
+    public StdBufferedReader(Reader reader) {}
+
+    // Returns true if there is something to read from the reader. 
+    // False if nothing is there
+    public boolean hasNext() throws IOException {}
+
+    // Returns a line (everything till the next line)
+    public char[] readLine() throws IOException {}
+
+    // Closing
+    public void close() throws IOException {}
+}
+```
+
+Типичное приложение Java управляет несколькими типами ресурсов, такими как файлы, потоки, сокеты и соединения с базами данных. В нашем случае, наш класс-обертка StdBufferedReader в конструкторе принимает экземпляр класса Reader, с которым и будет непосредственно работать, чтобы считывать символы. Экземпляр класса Reader в свою очередь тоже оборачивает какой-то ресурс, но более низкоуровневый, это может быть файл, сокет для сетевого соединения, или что-то другое, который он читает побайтово или кусками байтов. Этот ресурс "открывается" для чтения, как только мы создаем экземпляр нашего класса StdBufferedReader, потому что мы оборачиваем класс в конструкторе, который где-то глубоко в себе хранит дескриптор на ресурс. По правилам Java работы с ресурсами, мы должны кроме как открытия ресурса для работы, позволить его также "закрывать" после окончания работы. Для этого мы должны заимплементить интерфейс Closable. Этот интерфейс обязывает нас реализовать метод ```void close() throws IOException {}``, в котором нам нужно будет приказать экзампляру абстрактного класса Reader закрыть этот ресурс. 
+
+[Подробнее о том как правильно освобождать ресурсы в Java и о конструкции try-with-resources](https://habr.com/ru/post/178405/)
+
+[Видео о работе try с ресурсами и AutoClosable](https://www.youtube.com/watch?v=aHO60SmsfJA)
+
+### Метод readLine
+Метод readLine класса BufferedReader считывает отдает уже готовую стро
+
+### Метод hasNext
+
 
 ## Дополнительные ньюансы, на которые нужно обратить внимание  
 1. Строчки разделяется друг от друга в разных операционных системах по разному.  
@@ -106,7 +137,6 @@ This is Hauser.
 В Linux это будет одна строка (string) ```"Howdy, stranger!\nThis is Hauser."```, а в Windows ```"Howdy, stranger!\r\nThis is Hauser."```, но с разными разделителями строк.
 
 2. Строка "\n\n\n\n" представляет собой 5 пустых строчек, разделенных между собой \n
-
 
 Осталось только закодить!
 
