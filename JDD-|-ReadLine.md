@@ -1,0 +1,102 @@
+## Задача
+Задание состоит в том, чтобы реализовать свой класс BufferedReader и метод ```char[] readLine()``` и ```boolean hasNext()```. 
+
+## Мотивация
+BufferedReader это обертка над другим экземпляром Reader, который он принимает в конструктор. Задача обертки (декоратора) состоит в том, что он оборачивает экземпляры классов, которые наследуют абстрактный класс Reader (например CharArrayReader, FileReader и т.д.) и добавляет какую-то дополнительную свою функциональность на базе переданого экземпляра Reader, в нашем случае это возможность читать с IO не только посимвольно, а и построчно через нащ новый метод readLine(). 
+
+Стандартный CharArrayReader имеет для чтения только метод ```int read()```, который умеет считывать только посимвольно и метод ```int read(char b[], int off, int len)``` который считывает последовательный кусок символов (размер куска символов, который мы хотим считать за раз указывается нами в len). 
+
+Например, если мы хотим считать первую строчку из файла или иного источника со следующим содержимым: 
+
+```
+Howdy, stranger!
+This is Hauser.
+```
+
+То, если мы начнем считывать входящий поток байтов, который если логически представить в виде строки будет ```"Howdy, stranger!\nThis is Hauser."```, или этот же поток байтов в виде массива символов будет ```['H', 'o', 'w', 'd', 'y', ',', ' ', 's', 't', 'r', 'a', 'n', 'g', 'e', 'r', '!', 
+'\n', 'T', 'h', 'i', 's', ' ' , 'i', 's', ' ' , 'H', 'a', 'u', 's', 'e', 'r', '.']```, то нам придется вручную вызывать у него метод int read() столько раз, сколько символов до первого попавшегося символа '\n' или дергать метод int read() в цикле до тех пор пока не встретим '\n'. Метод int read(char b[], int off, int len) мы не можем использовать, потому что не знаем когда нам может попасться перенос строки (использовать len размером 1 нет смысла, так как это будет аналогично вызову метода посимвольного считываня int read(), а если мы укажим len как 2, то можем и вовсе пропустить символ переноса строчки когда придет строка вида "\n\n\n\n").
+
+Пример посимвольного считывания:
+```Java
+var text = new String("Howdy, stranger!\nThis is Hauser.");
+final var bytes = text.getBytes(StandardCharsets.UTF_8);
+var reader = new InputStreamReader(new ByteArrayInputStream(bytes));
+
+var sb = new StringBuilder();
+char ch;
+
+while ('\n' != (ch = (char) reader.read())) {
+	sb.append(ch);
+}
+
+System.out.println(Arrays.toString(sb.toString().toCharArray())); // ['H', 'o', 'w', 'd', 'y', ',', ' ', 's', 't', 'r', 'a', 'n', 'g', 'e', 'r', '!']
+```
+
+Мы же хотим создать класс StdBufferedReader c методом readLine(), который скроет от пользователя всю работу с символами и циклами. Пользователь хочет передать источник (reader), и получать при каждом вызове readLine следующую строчку до тех пор пока источник не скажет, что данных больше нет:
+
+```Java
+var text = new String("Howdy, stranger!\nThis is Hauser.");
+final var bytes = text.getBytes(StandardCharsets.UTF_8);
+var reader = new InputStreamReader(new ByteArrayInputStream(bytes));
+
+var bufferedReader = new StdBufferedReader(reader);
+var result = bufferedReader.readLine();
+
+System.out.println(result); // ['H', 'o', 'w', 'd', 'y', ',', ' ', 's', 't', 'r', 'a', 'n', 'g', 'e', 'r', '!']
+
+result = bufferedReader.readLine();
+System.out.println(result); // ['T', 'h', 'i', 's', ' ' , 'i', 's', ' ' , 'H', 'a', 'u', 's', 'e', 'r', '.']
+
+result = bufferedReader.readLine();
+System.out.println(Arrays.toString(result)); // []
+
+result = bufferedReader.readLine();
+System.out.println(Arrays.toString(result)); // []
+
+```
+
+Как видите, как только новых строчек в источнике уже нет, readLine() будет возвращать при последующих вызовах пустой массив символов. Если пользователь вашего класса захочет прочитать все строчки в источнике и остановиться как только они закончились (потому что дальше читать бессмыслено) то ему придется проверять, что результат вызова метода readLine() не равен []. Для удобства пользователя нужно добавить метод ```boolean hasNext()```, который будет возвращать true/false в зависимости от того есть ли еще строчки в источнике или нет.
+
+```Java
+var text = new String("Howdy, stranger!\nThis is Hauser.");
+final var bytes = text.getBytes(StandardCharsets.UTF_8);
+var reader = new InputStreamReader(new ByteArrayInputStream(bytes));
+
+var bufferedReader = new StdBufferedReader(reader);
+bufferedReader.hasNext(); // true
+var result = bufferedReader.readLine();
+
+System.out.println(result); // ['H', 'o', 'w', 'd', 'y', ',', ' ', 's', 't', 'r', 'a', 'n', 'g', 'e', 'r', '!']
+
+bufferedReader.hasNext(); // true
+bufferedReader.hasNext(); // true
+result = bufferedReader.readLine();
+System.out.println(result); // ['T', 'h', 'i', 's', ' ' , 'i', 's', ' ' , 'H', 'a', 'u', 's', 'e', 'r', '.']
+
+result = bufferedReader.readLine();
+System.out.println(Arrays.toString(result)); // []
+
+bufferedReader.hasNext(); // false
+```
+
+```Java
+var text = new String("Howdy, stranger!\nThis is Hauser.");
+final var bytes = text.getBytes(StandardCharsets.UTF_8);
+var reader = new InputStreamReader(new ByteArrayInputStream(bytes));
+
+var bufferedReader = new StdBufferedReader(reader);
+
+while (bufferedReader.hasNext()) {
+  System.out.println(bufferedReader.readLine());
+}
+//Howdy, stranger!
+//This is Hauser.
+```
+
+## Одно из возможных подходов к решению
+TODO
+
+## Дополнительные вещи, на которые нужно обратить внимание
+TODO
+
+
