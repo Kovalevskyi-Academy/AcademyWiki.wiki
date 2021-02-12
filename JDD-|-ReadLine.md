@@ -110,4 +110,4 @@ This is Hauser.
 
 Осталось только запрограммировать!
 
-[[images/happy_coder.gif]]
+[[images/happy_coder.gif|width=400]]
