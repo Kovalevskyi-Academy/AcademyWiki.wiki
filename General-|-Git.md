@@ -29,3 +29,4 @@
 * [Интерактивная обучающая игра и визуализация Git, в которой вы играете в качестве агента времени, решающего временные парадоксы](https://blinry.itch.io/oh-my-git)
 * [Git Versioning Model - PDF](https://scribestools.readthedocs.io/en/latest/_downloads/dist-GitCheatSheet-21.pdf)
 * [Github Cheatsheet - PDF](https://education.github.com/git-cheat-sheet-education.pdf)
+* [Частые вопросы по Git](https://tretyakov.net/post/chastye-voprosy-po-git/)
