@@ -1,6 +1,8 @@
 Содержание
 =================
 
+[[images/vim_hands.gif]]
+
 * [Игра PacVim ](#pacvim)  
 * [Игра Vim Adventures ](#vim_adventures)  
 * [Дополнительные материалы](#additional_links)
