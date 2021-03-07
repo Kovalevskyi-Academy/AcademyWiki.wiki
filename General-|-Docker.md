@@ -46,7 +46,7 @@ Docker — это прослойка над вашей операционной 
 * [*Шпаргалка по командам Docker*](https://tretyakov.net/post/shpargalka-po-komandam-docker/)
 * [Как запустить shell в докер контейнере?](https://unixhow.com/4511/kak-zapustit-shell-v-doker-kontejnere)  
 * [Видео | Основы Docker. Большой практический выпуск](https://www.youtube.com/watch?v=QF4ZF857m44&t=966s)
-* [Docker-шмокер и Kubernetes. Что это по рабоче-крестьянски](https://bor64.com/2019/03/12/docker-shmoker-i-kubernetes-chto-jeto-i-zachem/)  
+* [Docker-шмокер и Kubernetes. Что это такое по-рабоче-крестьянски](https://bor64.com/2019/03/12/docker-shmoker-i-kubernetes-chto-jeto-i-zachem/)  
 * [Раздел справки Microsoft по работе с Docker на Windows 10](https://docs.microsoft.com/ru-RU/windows/dev-environment/docker/overview)
 * [Видео | Установка Docker на Windows 10 без поддержи WSL2 или на более ранние версии Windows с помощью Docker Toolbox](https://www.youtube.com/watch?v=PHYRSPCD69U) 
 * [Установка Docker для Manjaro Linux](https://linuxconfig.org/manjaro-linux-docker-installation#h1-install-docker)
