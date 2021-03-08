@@ -103,15 +103,15 @@ CONTAINER ID        IMAGE               COMMAND             CREATED             
 <a name="materials"/>
 
 ### Материалы к изучению
+* [Видео | Зачем нужен и как работает Docker — ликбез](https://www.youtube.com/watch?v=KS80Knz-1Z4)
 * [Docker — самый простой и понятный туториал. Изучаем докер, так, если бы он был игровой приставкой](https://badcode.ru/docker-tutorial-dlia-novichkov-rassmatrivaiem-docker-tak-iesli-by-on-byl-ighrovoi-pristavkoi/#how_mount_local_dir_in_docker)
 * [Дополнительная шпаргалка по командам Docker](https://saladinkzn.github.io/blog/2014/docker-cheetsheet.html)
 
 <a name="additional_links"/>
 
 ## Дополнительные материалы
-* [**Видео | Зачем нужен и как работает Docker — ликбез**](https://www.youtube.com/watch?v=KS80Knz-1Z4)
-* [**Шпаргалка по командам Docker**](https://habr.com/ru/company/flant/blog/336654/)
 * [**Видео | Основы Docker. Большой практический выпуск**](https://www.youtube.com/watch?v=QF4ZF857m44&t=966s)  
+* [Шпаргалка по командам Docker](https://habr.com/ru/company/flant/blog/336654/)
 * [Как запустить shell в докер контейнере?](https://unixhow.com/4511/kak-zapustit-shell-v-doker-kontejnere)  
 * [Docker-шмокер и Kubernetes. Что это такое по-рабоче-крестьянски](https://bor64.com/2019/03/12/docker-shmoker-i-kubernetes-chto-jeto-i-zachem/)  
 * [Раздел справки Microsoft по работе с Docker на Windows 10](https://docs.microsoft.com/ru-RU/windows/dev-environment/docker/overview)
