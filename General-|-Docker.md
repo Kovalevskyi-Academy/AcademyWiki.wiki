@@ -113,5 +113,6 @@ CONTAINER ID        IMAGE               COMMAND             CREATED             
 * [Раздел справки Microsoft по работе с Docker на Windows 10](https://docs.microsoft.com/ru-RU/windows/dev-environment/docker/overview)
 * [Видео | Установка Docker на Windows 10 без поддержи WSL2 или на более ранние версии Windows с помощью Docker Toolbox](https://www.youtube.com/watch?v=PHYRSPCD69U) 
 * [Установка Docker для Manjaro Linux](https://linuxconfig.org/manjaro-linux-docker-installation#h1-install-docker)
+* [Изучаем Docker](https://habr.com/ru/company/ruvds/blog/438796/)
 
 
