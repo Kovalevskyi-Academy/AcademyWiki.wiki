@@ -98,6 +98,7 @@ CONTAINER ID        IMAGE               COMMAND             CREATED             
 <a name="materials"/>
 
 ### Материалы к изучению
+* [Дополнительная шпаргалка по командам Docker](https://saladinkzn.github.io/blog/2014/docker-cheetsheet.html)
 * [Докер с нуля: работа с контейнерами, часть 1](https://code.tutsplus.com/ru/tutorials/docker-from-the-ground-up-working-with-containers-part-1--cms-28483)
 * [Докер с нуля: работа с контейнерами, часть 2](https://code.tutsplus.com/ru/tutorials/docker-from-the-ground-up-working-with-container-part-2--cms-28486)
 
