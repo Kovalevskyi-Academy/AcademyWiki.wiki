@@ -67,7 +67,7 @@ CONTAINER ID        IMAGE               COMMAND             CREATED             
 
 `docker run -it -d <образ>` — Запускает контейнер в скрытом режиме (-d) на основе образа <образ>
 
-`docker run -d (скрытно) --rm (удалить после остановки) -p 80:80 (порт хоста:порт контейнера) -e <переменная>=<значение> -v <том или путь на хосте>/<путь внутри контейнера> --name <имя контейнера> <имя образа>`
+`docker run -d (скрытно) --rm (удалить после остановки) -p 80:80 (порт хоста:порт контейнера) -e <переменная>=<значение> -v <том или путь на хосте>/<путь внутри контейнера> (монтирование директории) --name <имя контейнера> <имя образа>`
 
 `docker ps` — Выводит в консоль список всех активных контейнеров.
 
@@ -95,25 +95,29 @@ CONTAINER ID        IMAGE               COMMAND             CREATED             
 
 `docker system prune` — Чистит все неиспользуемые образа, контейнеры, а так же сети (networks) и тома (volumes).
 
+#### Примеры команд
+`docker run -it us.gcr.io/artifacts-298104/java:v11 /bin/bash` — Опции `-i` и `-t` вместе с `/bin/bash` даёт доступ к выполнению команд в терминале внутри контейнера. Теперь, внутри этого контейнера можно выполнять любые команды, применимые к Ubuntu. 
+
+`docker run -v C:\projects\docker-example\:/mnt ubuntu /bin/bash` — Пример монтирования локальной директории на компьютере к директории в контейнере с помощью опции `-v`. Монтирование директории в Docker контейнер — это предоставление доступа контейнеру на чтение содержимого вашей папки `C:\projects\docker-example\`. Помимо чтения из этой папки, так же, контейнер может её изменять, и такая связь является двусторонней: при изменении файлов в основной ОС изменения будут видны в контейнере в директории `/mnt`, и наоборот.
+
 <a name="materials"/>
 
 ### Материалы к изучению
+* [Docker — самый простой и понятный туториал. Изучаем докер, так, если бы он был игровой приставкой](https://badcode.ru/docker-tutorial-dlia-novichkov-rassmatrivaiem-docker-tak-iesli-by-on-byl-ighrovoi-pristavkoi/#how_mount_local_dir_in_docker)
 * [Дополнительная шпаргалка по командам Docker](https://saladinkzn.github.io/blog/2014/docker-cheetsheet.html)
-* [Докер с нуля: работа с контейнерами, часть 1](https://code.tutsplus.com/ru/tutorials/docker-from-the-ground-up-working-with-containers-part-1--cms-28483)
-* [Докер с нуля: работа с контейнерами, часть 2](https://code.tutsplus.com/ru/tutorials/docker-from-the-ground-up-working-with-container-part-2--cms-28486)
-
 
 <a name="additional_links"/>
 
 ## Дополнительные материалы
-* [**Видео** | Зачем нужен и как работает Docker — ликбез](https://www.youtube.com/watch?v=KS80Knz-1Z4)
+* [**Видео | Зачем нужен и как работает Docker — ликбез**](https://www.youtube.com/watch?v=KS80Knz-1Z4)
 * [**Шпаргалка по командам Docker**](https://habr.com/ru/company/flant/blog/336654/)
-* [Видео | Основы Docker. Большой практический выпуск](https://www.youtube.com/watch?v=QF4ZF857m44&t=966s)  
+* [**Видео | Основы Docker. Большой практический выпуск**](https://www.youtube.com/watch?v=QF4ZF857m44&t=966s)  
 * [Как запустить shell в докер контейнере?](https://unixhow.com/4511/kak-zapustit-shell-v-doker-kontejnere)  
 * [Docker-шмокер и Kubernetes. Что это такое по-рабоче-крестьянски](https://bor64.com/2019/03/12/docker-shmoker-i-kubernetes-chto-jeto-i-zachem/)  
 * [Раздел справки Microsoft по работе с Docker на Windows 10](https://docs.microsoft.com/ru-RU/windows/dev-environment/docker/overview)
 * [Видео | Установка Docker на Windows 10 без поддержи WSL2 или на более ранние версии Windows с помощью Docker Toolbox](https://www.youtube.com/watch?v=PHYRSPCD69U) 
 * [Установка Docker для Manjaro Linux](https://linuxconfig.org/manjaro-linux-docker-installation#h1-install-docker)
-* [Изучаем Docker](https://habr.com/ru/company/ruvds/blog/438796/)
-
+* [Изучаем Docker (серия статей)](https://habr.com/ru/company/ruvds/blog/438796/)
+* [Докер с нуля: работа с контейнерами, часть 1](https://code.tutsplus.com/ru/tutorials/docker-from-the-ground-up-working-with-containers-part-1--cms-28483)
+* [Докер с нуля: работа с контейнерами, часть 2](https://code.tutsplus.com/ru/tutorials/docker-from-the-ground-up-working-with-container-part-2--cms-28486)
 
