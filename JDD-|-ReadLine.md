@@ -180,7 +180,7 @@ if (bufferCursor >= charCount) {
 int i;
 
 for (i = bufferCursor; i < charCount; i++) {
-  ...
+  ... // Ищем '\n'
 }
 ```
 
