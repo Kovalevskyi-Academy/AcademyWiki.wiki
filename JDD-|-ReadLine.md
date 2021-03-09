@@ -181,9 +181,9 @@ StringBuilder s = new StringBuilder();
 int i;
 
 for (i = bufferCursor; i < charCount; i++) {
-  ... // Ищем '\n'
-  if (/*символ равен '\n'*/) {
-    ... // нашли '\n'
+   // Ищем '\n'
+   if (buffer[i] == '\n') {
+    // нашли '\n'
     break;
   }
 }
