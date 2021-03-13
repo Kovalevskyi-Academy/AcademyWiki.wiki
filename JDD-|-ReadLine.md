@@ -204,9 +204,8 @@ private void fill() throws IOException {
 
 По правилам в Java при работе с ресурсами, мы должны после "открытие" ресурса для работы, позволить его также "закрывать" после окончания работы. Для этого мы должны заимплементить интерфейс Closable. Этот интерфейс обязывает нас реализовать метод ```void close() throws IOException {}```, в котором нам нужно будет приказать экземпляру абстрактного класса Reader закрыть этот ресурс.
 
-[Подробнее о том как правильно освобождать ресурсы в Java и о конструкции try-with-resources](https://habr.com/ru/post/178405/)  
-[Видео о работе try с ресурсами и AutoClosable](https://www.youtube.com/watch?v=aHO60SmsfJA)  
-[Подробнее об идиоме Resource Acquisition Is Initialization (RAII)](https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5_%D1%80%D0%B5%D1%81%D1%83%D1%80%D1%81%D0%B0_%D0%B5%D1%81%D1%82%D1%8C_%D0%B8%D0%BD%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F)
+* [Подробнее о том как правильно освобождать ресурсы в Java и о конструкции try-with-resources](https://habr.com/ru/post/178405/)  
+* [Видео о работе try с ресурсами и AutoClosable](https://www.youtube.com/watch?v=aHO60SmsfJA)  
 
 <a name="scenaries"/>
 
@@ -301,6 +300,11 @@ This is Hauser.
 <a name="additional-materials"/>
 
 ## Дополнительные материалы
+* [Java I/O Fundamentals](http://ocpj8.javastudyguide.com/ch23.html)
+* [Introduction to BufferedReader in Java](https://www.tutorialfor.com/blog-222307.htm)
+* [Understanding the Buffer class in Java](https://www.developer.com/java/other/article.php/10936_1367031_2/Understanding-the-Buffer-class-in-Java.htm)
+* [Эволюция Java на примере чтения строк из файла](https://habr.com/ru/post/269667/)
+* [Подробнее об идиоме Resource Acquisition Is Initialization (RAII)](https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5_%D1%80%D0%B5%D1%81%D1%83%D1%80%D1%81%D0%B0_%D0%B5%D1%81%D1%82%D1%8C_%D0%B8%D0%BD%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F)
 
 Осталось только закодить!
 
