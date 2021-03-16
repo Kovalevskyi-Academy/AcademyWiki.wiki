@@ -7,6 +7,11 @@
   * [Пример CSV в виде текста](#csv_example)
   * [Представление CSV в виде обьекта в памяти](#csv_object)
 * [Простая абстракция над CSV](#nano_sql)  
+  * [Insert](#insert_request)
+  * [Delete](#delete_request)
+  * [Update](#update_request)
+  * [Select](#select_request)
+  * [Join](#ijoin_request)
 * [Дополнительные материалы](#additional-links)
 
 <a name="introduction"/>
@@ -87,10 +92,22 @@ public class CsvHelper {
 
 <a name="nano_sql"/>
 
-### Простая абстракция над CSV
+## Простая абстракция над CSV
 
 Если продолжать строить абстракции дальше и попробовать реализовать очень простое подобие БД над нашим классом Csv для выполнения над ним простых операций, на подобии тех, которые существуют в языке SQL (select/insert/update/delete/join), то эти операции можно представить в виде соответсвующих классов с префиксом, например, Request (можно было выбрать префикс Operation, или какой-то другой, но остановимся на Request):
 
+
+```Java
+public class InsertRequest implements Request<Csv> {
+  public InsertRequest(Csv target, String[] line) {
+    // TODO
+  }
+
+  @Override
+  public Csv execute() {
+    // TODO
+  }
+```
 
 ```Java
 public class DeleteRequest implements Request<Csv> {
@@ -107,20 +124,8 @@ public class DeleteRequest implements Request<Csv> {
 ```
 
 ```Java
-public class InsertRequest implements Request<Csv> {
-  public InsertRequest(Csv target, String[] line) {
-    // TODO
-  }
-
-  @Override
-  public Csv execute() {
-    // TODO
-  }
-```
-
-```Java
-public class JoinRequest implements Request<Csv> {
-  public JoinRequest(Csv from, Csv on, String by) {
+public class UpdateRequest implements Request<Csv> {
+  public UpdateRequest(Csv target, Selector whereSelector, Selector updateToSelector) {
     // TODO
   }
 
@@ -143,8 +148,8 @@ public class SelectRequest implements Request<Csv> {
 ```
 
 ```Java
-public class UpdateRequest implements Request<Csv> {
-  public UpdateRequest(Csv target, Selector whereSelector, Selector updateToSelector) {
+public class JoinRequest implements Request<Csv> {
+  public JoinRequest(Csv from, Csv on, String by) {
     // TODO
   }
 
@@ -168,6 +173,30 @@ public interface Request<T> {
 public record Selector(String fieldName, String value) {}
 ```    
 
+<a name="insert_request"/>
+
+### Insert
+//TODO
+
+<a name="delete_request"/>
+
+### Delete
+//TODO
+
+<a name="update_request"/>
+
+### Update
+//TODO
+
+<a name="select_request"/>
+
+### Select
+//TODO
+
+<a name="join_request"/>
+
+### Join
+//TODO
 
 <a name="additional-links"/>
 
