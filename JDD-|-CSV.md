@@ -6,6 +6,7 @@
 * [Введение](#introduction)  
   * [Пример CSV в виде текста](#csv_example)
   * [Представление CSV в виде обьекта в памяти](#csv_object)
+* [Простая абстракция над CSV](#nano_sql)  
 * [Дополнительные материалы](#additional-links)
 
 <a name="introduction"/>
@@ -53,11 +54,11 @@ public class Csv {
   }
   
   public String[] header() {
-    return this.header();
+    return this.header;
   }
 
   public String[][] values() {
-    return this.values();
+    return this.values;
   }  
 }
 ```
@@ -65,9 +66,7 @@ public class Csv {
 Если у вас Java 15 или выше, то код можно упростить, используя [record-class](https://habr.com/ru/post/484700/)
 
 ```Java
-public record Csv(String[] header, String[][] values) {
-
-}
+public record Csv(String[] header, String[][] values) {}
 
 ```
 
@@ -86,7 +85,88 @@ public class CsvHelper {
 
 ```
 
+<a name="nano_sql"/>
 
+### Простая абстракция над CSV
+
+Если продолжать строить абстракции дальше и попробовать реализовать очень простое подобие БД над нашим классом Csv для выполнения над ним простых операций, на подобии тех, которые существуют в языке SQL (select/insert/update/delete/join), то эти операции можно представить в виде соответсвующих классов с префиксом, например, Request (можно было выбрать префикс Operation, или какой-то другой, но остановимся на Request):
+
+
+```Java
+public class DeleteRequest implements Request<Csv> {
+
+  public DeleteRequest(Csv target, Selector whereSelector) {
+    // TODO
+  }
+
+  @Override
+  public Csv execute() {
+    // TODO
+  }
+}
+```
+
+```Java
+public class InsertRequest implements Request<Csv> {
+  public InsertRequest(Csv target, String[] line) {
+    // TODO
+  }
+
+  @Override
+  public Csv execute() {
+    // TODO
+  }
+```
+
+```Java
+public class JoinRequest implements Request<Csv> {
+  public JoinRequest(Csv from, Csv on, String by) {
+    // TODO
+  }
+
+  @Override
+  public Csv execute() {
+    // TODO
+  }
+```
+
+```Java
+public class SelectRequest implements Request<Csv> {
+  public SelectRequest(Csv target, Selector selector, String[] columns) {
+    // TODO
+  }
+
+  @Override
+  public String[][] execute() {
+    // TODO
+  }
+```
+
+```Java
+public class UpdateRequest implements Request<Csv> {
+  public UpdateRequest(Csv target, Selector whereSelector, Selector updateToSelector) {
+    // TODO
+  }
+
+  @Override
+  public Csv execute() {
+    // TODO
+  }
+```
+
+Все эти классы-операции обьединяет то, что они должны реализовать метод `execute()` интерфейса `Request`, в котором у каждого класса происходит непосредственная логика их работа над Csv:
+
+```Java
+public interface Request<T> {
+    abstract T execute();
+}
+```
+
+Также в некоторых классах используется вспомогательный record-класс Selector, который инкапсуляцирует название какого-то поля и его значение.
+
+```Java
+public record Selector(String fieldName, String value) {}
+```    
 
 
 <a name="additional-links"/>
