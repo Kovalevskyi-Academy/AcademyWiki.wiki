@@ -386,7 +386,7 @@ Vasya, Berlin, dog
 Petr, London, cat
 ```
 
-by (Strnig):
+by (String):
 ```
 name
 ```
