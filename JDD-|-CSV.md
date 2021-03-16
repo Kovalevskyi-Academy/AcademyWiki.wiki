@@ -176,27 +176,228 @@ public record Selector(String fieldName, String value) {}
 <a name="insert_request"/>
 
 ### Insert
-//TODO
+
+Принимает в конструктор target типа Csv и line типа массив строк, что логически представляют собой строку-значение. При выполнении, должен создать новый обьект типа Csv, но уже с учетом добавленой этой новой строки-значения
+
+
+Дано:
+
+target (Csv):
+```
+name, surname, age
+Petr, Petrov, 18
+```
+
+line (String[]):
+```
+Vasya, Vasiliev, 19
+```
+
+Результат:
+```
+name, surname, age
+Petr, Petrov, 18
+Vasya, Vasiliev, 19
+```
 
 <a name="delete_request"/>
 
 ### Delete
-//TODO
+
+Принимает в конструктор target типа Csv и whereSelector типа Selector, что логически представляют собой название поля (fieldName) и его значение (value). При выполнении, удалить из target любую строку-значение, у которой значение поля совпадает с value
+
+Дано:
+
+target (Csv):
+```
+name, surname, age
+Petr, Petrov, 18
+Vasya, Vasiliev, 19
+```
+
+whereSelector:
+```
+fieldName: name
+value Vasya
+```
+
+Результат:
+```
+name, surname, age
+Petr, Petrov, 18
+```
+
+В результати из Csv удалили целую строку `Vasya, Vasiliev, 19`, т.к. у нее значение поля совпало с переданным value.
 
 <a name="update_request"/>
 
 ### Update
-//TODO
+Работает по похожему принципу как DeleteRequest, но только у строки, у которой значение поля совпало с переданным value обновляет поле на значения с селектора updateToSelector
+
+Дано:
+
+target (Csv):
+```
+name, surname, age
+Petr, Petrov, 18
+Vasya, Vasiliev, 19
+```
+
+whereSelector:
+```
+fieldName: name
+value Vasya
+```
+
+updateToSelector:
+```
+fieldName: age
+value: 31
+```
+
+
+Результат:
+```
+name, surname, age
+Petr, Petrov, 18
+Vasya, Vasiliev, 31
+```
 
 <a name="select_request"/>
 
 ### Select
-//TODO
+Csv target, Selector selector, String[] columns
+Принимает в конструктор target типа Csv и selector типа Selector, что логически представляют собой название поля (fieldName) и его значение (value), а также названия полей (полей) с именем columns в виде массива строк. При выполнении, ищет в target все строки-значения, которые удовлетвоняют селектор selector, и потом позвращает только те поля, названия которых есть в массиве аргумента columns
+
+
+Пример 1.
+
+Дано:
+
+target (Csv):
+```
+name, surname, age
+Petr, Petrov, 18
+Vasya, Vasiliev, 19
+```
+
+selector:
+```
+fieldName: surname
+value Petrov
+```
+
+columns:
+```
+[name, surname]
+```
+
+
+Результат:
+```
+[
+  [Petr, Petrov]
+]
+```
+
+
+
+Пример 2.
+
+Дано:
+
+target (Csv):
+```
+name, surname, age
+Petr, Petrov, 18
+Vasya, Vasiliev, 18
+```
+
+selector:
+```
+fieldName: surname
+value Petrov
+```
+
+columns:
+```
+[]
+```
+
+
+Результат:
+```
+[
+  [Petr, Petrov, 18]
+]
+```
+
+
+Пример 3.
+
+Дано:
+
+target (Csv):
+```
+name, surname, age
+Petr, Petrov, 18
+Vasya, Vasiliev, 18
+```
+
+selector:
+```
+fieldName: age
+value 18
+```
+
+columns:
+```
+[name]
+```
+
+
+Результат:
+```
+[
+  [Petr],
+  [Vasya]
+]
+```
 
 <a name="join_request"/>
 
 ### Join
-//TODO
+
+Получает два Cvs и обьединяет их по полю `by`
+
+Дано:
+
+from (Csv):
+```
+name, surname, age
+Petr, Petrov, 18
+Vasya, Vasiliev, 18
+```
+
+on (Csv):
+```
+name, city, pet
+Vasya, Berlin, dog
+Petr, London, cat
+```
+
+by (Strnig):
+```
+name
+```
+
+Результат:
+
+```
+name, surname, age, city, pet
+Petr, Petrov, 18, London, cat
+Vasya, Vasiliev, 18, Berlin, dog
+```
 
 <a name="additional-links"/>
 
