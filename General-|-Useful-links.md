@@ -11,6 +11,7 @@
 ## Java - JDD
  * [Первое знакомство с протоколом HTTP через написание простейшего Web сервера на Java](https://habr.com/ru/post/441150/)
  * [Программирование сокетов на Java](http://www.quizful.net/post/java-socket-programming)
+ * [HTTP сервер за 15 минут](https://habr.com/ru/post/69136/)
  * [Клиент-сервер шаг — за — шагом, от однопоточного до многопоточного (Client-Server step by step)](https://habr.com/ru/post/330676/)
  * [Причуды Stream API](https://habr.com/ru/company/jugru/blog/337534/)
  * [Основные отличия Java IO и Java NIO](https://habr.com/ru/post/235585/)
