@@ -19,3 +19,4 @@
  * [REST API на Java без фреймворков](https://habr.com/ru/company/otus/blog/480564/)
  * [Своя СУБД за 3 недели. Нужно всего лишь каждый день немного времени…](https://habr.com/ru/post/347274/)
  * [Зачем учить Java и как делать это эффективно. Доклад Яндекса](https://habr.com/ru/company/yandex/blog/481688/)
+ * [Миллион строк плохого кода](https://habr.com/ru/post/256887/)
