@@ -66,6 +66,6 @@
 
 ## Дополнительные материалы  
 * [Серия видео о Vim](https://www.youtube.com/playlist?list=PLcjongJGYetkY4RFSVftH43F91vgzqB7U)
-* Практическое использование Vim. Автор: Нейл Дрю (Practical Vim: Edit Text at the Speed of Thought by Drew Neil)
+* [Практическое использование Vim. Автор: Нейл Дрю](http://needworld.ru/attachments/drju-nejl-prakticheskoe-ispolzovanie-vim-pdf.22182/)
 * [Покоряя редактор Vim: как зайти, выйти и сделать что-то полезное?](https://proglib.io/p/exploring-vim)
 * [VimGolf Challenges](https://www.vimgolf.com/)
