@@ -11,7 +11,7 @@
   * [Delete](#delete_request)
   * [Update](#update_request)
   * [Select](#select_request)
-  * [Join](#ijoin_request)
+  * [Join](#join_request)
 * [Дополнительные материалы](#additional-links)
 
 <a name="introduction"/>
