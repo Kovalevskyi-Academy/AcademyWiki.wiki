@@ -297,7 +297,7 @@ This is Hauser.
 
 4. Наш класс не должен позволять создавать буфер с 0 или отрицательным размером, а также работа класса StdBufferedReader будет невозможна, если нам передадут null вместо экземпляра класса Reader 
 
-<a name="additional-materials"/>
+<a name="additional-links"/>
 
 ## Дополнительные материалы
 * [Java I/O Fundamentals](http://ocpj8.javastudyguide.com/ch23.html)
