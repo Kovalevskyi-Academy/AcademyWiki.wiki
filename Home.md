@@ -1,3 +1,5 @@
 ##  Добро пожаловать в справочную Академии Ковалевского!
 
-[[images/java_coding_bootcamp.png|alt=Input Stream Class Hierarchy]]
+[[images/jcb.png|alt=Java CodingBootcamp]]
+
+[[images/jdd.png|alt=Java DeepDive]]
