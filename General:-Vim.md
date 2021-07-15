@@ -2,11 +2,11 @@
 
 Содержание
 =================
-
+* [Vim Cheat Sheet (Rus)](#vim_cheat_sheet)
 * [Игра PacVim ](#pacvim)  
 * [Игра Vim Adventures ](#vim_adventures)  
 * [Дополнительные материалы](#additional_links)
-
+## Vim Cheat Sheet - хороший справочник на русском (https://vim.rtorr.com/lang/ru)
 <a name="pacvim"/>
 
 ## Игра PacVim 
