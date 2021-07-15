@@ -1,6 +1,6 @@
 ## Поэтапная инструкция
 ### Терминал
-* cd /Users/профиль_пользователя(далее imac)/.ssh/
+> cd /Users/профиль_пользователя(далее imac)/.ssh/
 
 создаем c rsa: `ssh-keygen -t rsa -C "petya@gmail.com"`
 
