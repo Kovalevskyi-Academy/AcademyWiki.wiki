@@ -1,10 +1,8 @@
 ## Поэтапная инструкция
 ### Терминал
-> cd /Users/профиль_пользователя(далее imac)/.ssh/
-
-создаем c rsa: `ssh-keygen -t rsa -C "petya@gmail.com"`
-
-или с ecdsa: `ssh-keygen -t ecdsa -C "petya@gmail.com"`
+* cd /Users/профиль_пользователя(далее imac)/.ssh/
+* создаем c rsa: `ssh-keygen -t rsa -C "petya@gmail.com"`
+* или с ecdsa: `ssh-keygen -t ecdsa -C "petya@gmail.com"`
 
 > Enter file in which to save the key (/Users/imac/.ssh/id_ecdsa): /Users/imac/.ssh/id_ecdsa_google_cloud_repositories
 
