@@ -8,6 +8,7 @@
 * [Дополнительные материалы](#additional_links)
 
 <a name="vim_cheat_sheet"/>
+
 ## Vim Cheat Sheet
 Хороший справочник на русском [https://vim.rtorr.com/lang/ru](https://vim.rtorr.com/lang/ru)
 
