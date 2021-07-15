@@ -6,7 +6,10 @@
 * [Игра PacVim ](#pacvim)  
 * [Игра Vim Adventures ](#vim_adventures)  
 * [Дополнительные материалы](#additional_links)
+
+<a name="vim_cheat_sheet"/>
 ## Vim Cheat Sheet - хороший справочник на русском (https://vim.rtorr.com/lang/ru)
+
 <a name="pacvim"/>
 
 ## Игра PacVim 
