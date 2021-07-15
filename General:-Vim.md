@@ -6,6 +6,7 @@
 * [Игра PacVim ](#pacvim)  
 * [Игра Vim Adventures ](#vim_adventures)  
 * [Дополнительные материалы](#additional_links)
+* [Hacks](#vim_hacks)
 
 <a name="vim_cheat_sheet"/>
 
@@ -74,3 +75,13 @@
 * [Практическое использование Vim. Автор: Нейл Дрю](http://needworld.ru/attachments/drju-nejl-prakticheskoe-ispolzovanie-vim-pdf.22182/)
 * [Покоряя редактор Vim: как зайти, выйти и сделать что-то полезное?](https://proglib.io/p/exploring-vim)
 * [VimGolf Challenges](https://www.vimgolf.com/)
+
+<a name="vim_hacks"/>
+
+## Hacks
+Если "не работает" `--VISUAL MODE--` в vim:
+найдите файл `.vimrc`
+добавьте в него строку `:set bg=dark` (либо `light`) и сохраните
+
+Обычно он лежит в домашней директории, но можно найти этой командой `vim --version | grep vimrc`
+если файла нет, создайте его touch .vimrc
