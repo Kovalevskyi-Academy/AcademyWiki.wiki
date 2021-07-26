@@ -9,7 +9,8 @@
 
 ## Importantly
 
-- Zeus should lay in the root folder of the student's project **([EXAMPLE](detailManualsOfZeus/Zeus-images/projectFolder.md))**
+- Zeus should lay in the root folder of the student's project
+  **([EXAMPLE](detailManualsOfZeus/Zeus-images/rootFolder.png))**
 - use Java 16 and above
 
 ## Course keys
