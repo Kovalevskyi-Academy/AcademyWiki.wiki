@@ -9,7 +9,7 @@
 
 ## Importantly
 
-- Zeus should lay in the root folder of the student's project **([EXAMPLE](detailManualsOfZeus/projectFolder.md))**
+- Zeus should lay in the root folder of the student's project **([EXAMPLE](detailManualsOfZeus/images/projectFolder.md))**
 - use Java 16 and above
 
 ## Course keys
@@ -58,11 +58,11 @@ An alias for Zeus is registered in Google Cloud. Therefore, the command will be 
 
 ## Detail about each command
 
-- [show](detailManualsOfZeus/show.md)
-- [style](detailManualsOfZeus/style.md)
-- [test](detailManualsOfZeus/test.md)
-- [pass](detailManualsOfZeus/pass.md)
-- [maven](detailManualsOfZeus/maven.md)
+- [show](detailManualsOfZeus/Zeus-show.md)
+- [style](detailManualsOfZeus/Zeus-style.md)
+- [test](detailManualsOfZeus/Zeus-test.md)
+- [pass](detailManualsOfZeus/Zeus-pass.md)
+- [maven](detailManualsOfZeus/Zeus-maven.md)
 
 - `update` - download the latest release of Zeus
 
