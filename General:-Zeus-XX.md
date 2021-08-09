@@ -16,6 +16,7 @@
 ## Course keys
 * jcb - Java Coding Bootcamp
 * jdd - Java Deep Dive
+* awj - Algorithms With Java
 
 ## How to use
 - while writing the solution:
