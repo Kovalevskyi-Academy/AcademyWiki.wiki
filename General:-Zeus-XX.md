@@ -22,7 +22,7 @@
     - run code style checker separately
     - run tests separately for each day or even a separate test (the latter is optional)
 - when submitting a job, you must use `pass`.
-  The task can be completed in parts - it is not necessary to turn in at once all day.
+  The task can be completed in parts - it is not necessary to turn it in at once all day.
   You can even turn in only one point from your scoring card of the current day!
 
 `<ZEUS>` — Zeus JAR file, example **Zeus-27.jar**
@@ -35,7 +35,7 @@
 
 `java -jar <ZEUS> <KEY>... <COMMAND> <KEY>...`
 
-### Google claud run Zeus
+### Google cloud run Zeus
 An alias for Zeus is registered in Google Cloud. Therefore, the command will be like this:
 `zeus <KEY>... <COMMAND> <KEY>...`
 
@@ -54,7 +54,7 @@ An alias for Zeus is registered in Google Cloud. Therefore, the command will be 
 * `maven` - run maven presets or custom commands
 * `update` - download the latest Zeus release
 
-> all commands have own help menu, use key **-h** or **--help** to get help
+> all commands have their own help menu, use key **-h** or **--help** to get help
 > example: `java -jar Zeus-27.jar pass -h`
 
 ## Detail about each command
@@ -83,16 +83,16 @@ An alias for Zeus is registered in Google Cloud. Therefore, the command will be 
 
 ### run tests
 
-* `java -jar Zeus-27.jar test jcb -w0 -d4` — run all test of the week0 day4
-* `java -jar Zeus-27.jar test jcb -w0 -d4 -В` — run all test of the week0 day4 in debug mode
+* `java -jar Zeus-27.jar test jcb -w0 -d4` — run all tests of the week0 day4
+* `java -jar Zeus-27.jar test jcb -w0 -d4 -В` — run all tests of the week0 day4 in debug mode
 * `java -jar Zeus-27.jar test jcb -w0 -d4 -i0` — run only first test class of the week0 day4
 * `java -jar Zeus-27.jar test jcb -w0 -d4 -i1` — run only second test class of the week0 day4
 
 > `jcb` — tells Zeus which course to run tests from.
 
-`java -jar Zeus-27.jar test jcb -w0 -d4 -i1 -v` — run only second test class of the week0 day4 **END** show extra long error messages
+`java -jar Zeus-27.jar test jcb -w0 -d4 -i1 -v` — run only second test class of the week0 day4 **END** show extra-long error messages
 
-`zeus test jcb -w0 -d4 -i1 -v` — the same, but in google claud
+`zeus test jcb -w0 -d4 -i1 -v` — the same, but in google cloud
 
 > `-v` — special kay for `test` command, more verbose
 
@@ -101,4 +101,4 @@ An alias for Zeus is registered in Google Cloud. Therefore, the command will be 
 
 `java -jar Zeus-27.jar pass jcb -w0 -d4 -i0` - starts first checking the code style of the entire project, and then runs the tests specified: week0, day4, test class1
 
-`zeus pass jcb -w0 -d4 -i0` - the same, but in google claud
+`zeus pass jcb -w0 -d4 -i0` - the same, but in google cloud
