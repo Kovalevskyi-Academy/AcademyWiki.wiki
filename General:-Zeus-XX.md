@@ -79,7 +79,7 @@ An alias for Zeus is registered in Google Cloud. Therefore, the command will be 
 
 ### run checkstyle
 `java -jar Zeus-27.jar style` — local run
-`zeus style` — claud run
+`zeus style` — cloud run
 
 ### run tests
 
