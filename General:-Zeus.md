@@ -5,7 +5,7 @@
 - controlling maven of your project
 - checking a style of code with Checkstyle
 - testing students solutions with JUnit
-- downloading the latest releases of Zeus from [repo](https://github.com/Kovalevskyi-Academy/Zeus)
+- [downloading the latest releases of Zeus from repo](https://github.com/Kovalevskyi-Academy/Zeus/releases)
 
 ## Importantly
 
