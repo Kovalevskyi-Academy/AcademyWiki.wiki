@@ -11,6 +11,6 @@
 * `-d`,`--day=<day>` - day number
 * `-i`,`--id=<id>` - container id
 * `-e`,`--error` - show only errors
-* `-D`,`--debug` - show std out/error prints and time of each test
+* `-db`,`--debug` - show std out/error prints and time of each test
 * `-v`,`--verbose` - show extra long error messages
 * `-h`,`--help` - show help

@@ -42,7 +42,7 @@ An alias for Zeus is registered in Google Cloud. Therefore, the command will be 
 
 ## Zeus keys
 
-* `-d`,`--dev` - developer mode
+* `-dm`,`--developer-mode` - developer mode
 * `-h`,`--help` - show help
 * `-V`,`--version` - show version
 
