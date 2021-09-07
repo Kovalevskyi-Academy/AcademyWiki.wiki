@@ -2,7 +2,7 @@
 
 ***
 
-```Ctrl + Mouse whell``` — меняет размер текста в текущем окне (очень помогает при демонстрациях экрана во время code review и не только). Для использования нужно в настройках IDEA ```File - Settings - General - Editor - Mouse Control``` дополнительно отметить пункт ```Change font size with Ctrl+Mouse Whell```  
+```Ctrl + Mouse whell``` — меняет размер текста в текущем окне (очень помогает при демонстрациях экрана во время code review и не только). Для использования нужно в настройках IDEA ```File - Settings - Editor - General - Mouse Control``` дополнительно отметить пункт ```Change font size with Ctrl+Mouse Whell```  
 ```Ctrl + D``` — продублировать выделенное  
 ```Ctrl + F12``` — показывает список методов в текущем классе  
 ```Ctrl + F6``` — изменить сигнатуру метода  
