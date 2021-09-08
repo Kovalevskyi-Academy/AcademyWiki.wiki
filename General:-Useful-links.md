@@ -8,6 +8,13 @@
  * [Всё о методе main()](http://zonakoda.ru/vsyo-o-metode-main.html)
  * [Полное руководство по Java 8 Stream API в картинках и примерах](https://annimon.com/article/2778)    
 
+## Java - AWJ
+Введение в анализ сложности алгоритмов:
+ * [(часть 1)](https://habr.com/ru/post/196560/)
+ * [(часть 2)](https://habr.com/ru/post/195482/)
+ * [(часть 3)](https://habr.com/ru/post/195996/)
+ * [(часть 4)](https://habr.com/ru/post/196226/)
+
 ## Java - JDD
  * [Первое знакомство с протоколом HTTP через написание простейшего Web сервера на Java](https://habr.com/ru/post/441150/)
  * [Программирование сокетов на Java](http://www.quizful.net/post/java-socket-programming)
