@@ -1,4 +1,4 @@
-![csv png](./csv_pictures/csv.png)
+[[csv_pictures/csv.png]]
 
 Содержание
 =================
