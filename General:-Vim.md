@@ -1,4 +1,4 @@
-[[vim_hands.gif]]
+![gif](./pictures/vim_hands.gif)
 
 Содержание
 =================

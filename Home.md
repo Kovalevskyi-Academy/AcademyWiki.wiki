@@ -1,5 +1,5 @@
 ##  Добро пожаловать в справочную Академии Ковалевского!
 
-[[jcb.png|alt=Java CodingBootcamp]]
+![jcb](./JCB/pictures/jcb.png)
 
-[[jdd.png|alt=Java DeepDive]]
+![JDD](./JDD/pictures/jdd.png)
