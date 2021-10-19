@@ -11,8 +11,6 @@
 
 ![git](./pictures/brainwashing_git_cheat_sheet.jpg)
 
-[Открыть в полном размере](https://raw.githubusercontent.com/wiki/Kovalevskyi-Academy/AcademyWiki/images/brainwashing_git_cheat_sheet.jpg)
-
 ### Интерактивная шпаргалка от компании NDP Software
 Эта шпаргалка великолепна, потому что она показывает отношения между основными областями git (stash, workspace, index, local repository и upstream repository). А также это дополняется комментариями как эти разные области связываются вместе, которые помогают лучше понять, как работает git и как заставить его делать то, что вы хотите!
 

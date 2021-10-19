@@ -18,7 +18,7 @@ _________________________________________________
     
 
 2. Авторизуйтесь, в командной строке введите команду: `gcloud auth login`
-	![screen](./cloud_shell_images/autorization.png)
+	![authorization.png](./cloud_shell_images/autorization.png)
 	Обычно автоматически открывается браузер по ссылке из консоли. Если автоматически этого не произошло — скопируйте появившуюся в консоли  ссылку и вставьте её в браузер. Предоставьте доступ для Google Cloud SDK от имени своего google аккаунта.
 
 3. Подгрузите подготовленный нами набор настроек для Google Cloud Shell. Для этого введите команду: 
@@ -29,7 +29,7 @@ _В процессе работы команды может понадобить
 Эта штука выведет много текста в консоль. А по завершению процесса будет мигать надпись: `©Kovalevskyi Academy`
 
 4. Начните рабочую сессию. Подключитесь к удалённой машине при помощи команды: `gcloud cloud-shell ssh --authorize-session`
-    ![start_session](./cloud_shell_images/start_session.png)
+    ![start_session.png](./cloud_shell_images/start_session.png)
 В первый раз или сразу после сброса Google Cloud Shell — запуск удаленной рабочей среды займет пару минут. Не спешите, дайте облачному компьютеру установить все необходимые для работы штуки.  
 Эту команду необходимо будет использовать каждый раз, при подключении к Google Cloud Shell.  
 Теперь можно творить магию в командной строке. Если какие-то типичные команды не найдены — возможно вы не дали 2 минут для их установки. Ну, или что-то упустили из предыдущих пунктов.  
@@ -43,14 +43,14 @@ _В процессе работы команды может понадобить
 
 Теперь по пунктам.
 1. Введите команды в терминале в сессии Google Cloud Shell:
-    - `cd ~/..` —перемещаемся в директорию `home` ![cast](./cloud_shell_images/cd.png)
-    - `rm -rf *` — удаляем все ![cast](./cloud_shell_images/remove.png)
-    - `exit` — покидаем сессию ![cast](./cloud_shell_images/exit.png)
+    - `cd ~/..` —перемещаемся в директорию `home` ![cd.png](./cloud_shell_images/cd.png)
+    - `rm -rf *` — удаляем все ![remove.png](./cloud_shell_images/remove.png)
+    - `exit` — покидаем сессию ![exit.png](./cloud_shell_images/exit.png)
 2. Идем в браузер и находим сайт Google Cloud Shell. Через поисковик это неплохо выходит. Или через Google Cloud Console. В любом случае нас интересует следующий значек:
-    ![icon](./cloud_shell_images/shell_icon.png)
+    ![shell_icon.png](./cloud_shell_images/shell_icon.png)
 4. Нажимаем три вертикальные точки —> Restart —> 
-    ![dots](./cloud_shell_images/3_dots.png)
+    ![3_dots.png](./cloud_shell_images/3_dots.png)
 	—> need clear VM —> restart
-	 ![restart](./cloud_shell_images/reboot.png)
+	 ![reboot.png](./cloud_shell_images/reboot.png)
 	
 6. Ждем три минуты, а потом  _**повторяем с 1 по 4 пункты подключения**_.
