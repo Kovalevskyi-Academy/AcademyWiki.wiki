@@ -66,6 +66,7 @@ gcloud cloud-shell ssh --authorize-session
 4. Нажимаем три вертикальные точки —> Restart —> 
     
 	[[cloud_shell_images/3_dots.png|alt=3_dots.png]]
+	
 	—> need clear VM —> restart
 	
 	[[cloud_shell_images/reboot.png|alt=reboot.png]]
