@@ -1,5 +1,5 @@
 ##  Добро пожаловать в справочную Академии Ковалевского!
 
-![jcb](JCB/pictures/jcb.png)
+[[JCB/pictures/jcb.png|alt=jcb.png]]
 
-![JDD](JDD/pictures/jdd.png)
+[[JDD/pictures/jdd.png|alt=jdd.png]]

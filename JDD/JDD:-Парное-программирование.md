@@ -1,6 +1,6 @@
 # Совместная разработка и решение проблем
 
-![korea style jpg](./pair_programming_pictures/korea_style.jpg)
+[[pair_programming_pictures/korea_style.jpg|alt=korea_style.jpg]]
 
 Содержание
 =================
@@ -42,15 +42,15 @@ Code With Me позволяет вам делиться окном текуще�
 Этот инструмент представлен в виде плагина, доступного в IntelliJ IDEA и других IDE на основе IntelliJ, начиная со сборки 2020.2 (2020.2.x).
 Все, что нужно сделать – это загрузить последнюю доступную версию IntelliJ IDEA (сойдет и Community edition) и установить плагин Code With Me из Marketplace ( File | Preferences / Settings | Plugins | Marketplace):
 
-![kwm1.png](./pair_programming_pictures/kwm1.png)
+[[pair_programming_pictures/kwm1.png|alt=kwm1.png]]
 
-После этого на панели инструментов появится команда, с помощью которой можно создать общую веб-ссылку, которую затем отправить коллеге, чтобы он мог присоединиться к среде IDE:
+После этого на панели инструментов появится команда, с ее помощью можно создать общую веб-ссылку, которую затем отправить коллеге, чтобы он мог присоединиться к среде IDE:
 
-![kwm2.png](./pair_programming_pictures/kwm2.png)
+[[pair_programming_pictures/kwm2.png|alt=kwm2.png]]
 
-![kwm3.png](./pair_programming_pictures/kwm3.png)
+[[pair_programming_pictures/kwm3.png|alt=kwm3.png]]
 
-![kwm4.gif|alt=Успешный сеанс совместной работы](./pair_programming_pictures/kwm4.gif)
+[[pair_programming_pictures/kwm4.gif|alt=kwm4.gif Успешный сеанс совместной работы]]
 
 На текущий момент Code With Me находится в режиме раннего тестирования – Early Access Program. Хотя это и предполагает вероятность некоторых ошибок и нестабильной работы, но зато функцию можно использовать бесплатно.
 

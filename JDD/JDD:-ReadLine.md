@@ -3,7 +3,7 @@ _Это одно из самых сложных заданий в курсе. П
 показаться легкой, а потом знатно закипеть мозг и казаться, что большинство не сильно страдает при
 решении задачи и даже получает от этого удовольствие, а вы тот, кто мучается за всех остальных._
 
-[[read_line_pictures/streams_everywhere.jpg]]
+[[read_line_pictures/streams_everywhere.jpg|alt=streams_everywhere.jpg]]
 
 Содержание
 =================
@@ -455,4 +455,4 @@ Windows ```"Howdy, stranger!\r\nThis is Hauser."```, но с разными ра
 
 Осталось только закодить!
 
-[[read_line_pictures/happy_coder.gif]]
+[[read_line_pictures/happy_coder.gif|alt=streams_everywhere.jpg]]
