@@ -26,7 +26,7 @@ CSV — текстовый формат, придуманный для обме�
 ### Пример CSV в виде текста
 Рассмотрим, пример табличного представления данных, которое нужно представить в CSV:
 
-![csv_example](./csv_pictures/csv_example.png)
+[[csv_pictures/csv_example.png]]
 
 В этом примере видим 3 строки (rows) и 4 поля (fields). Каждая строка должна иметь одинаковое количество полей. Первая строка, с точки зрения пользователя, логически представляет собой строку-заголовок (header), а две последующие строки — строки-значения (values). 
 
@@ -75,7 +75,7 @@ public record Csv(String[] header, String[][] values) {}
 
 ```
 
-А для того чтобы превращать Csv обьект в файл и наоборот, можно создать класс-хелпер, который будет иметь методы со следующей сигнатурой: 
+А, для того чтобы превращать Csv обьект в файл и наоборот, можно создать класс-хелпер, который будет иметь методы со следующей сигнатурой: 
 
 ```Java
 public class CsvHelper {
@@ -107,6 +107,7 @@ public class InsertRequest implements Request<Csv> {
   public Csv execute() {
     // TODO
   }
+}
 ```
 
 ```Java
@@ -133,6 +134,7 @@ public class UpdateRequest implements Request<Csv> {
   public Csv execute() {
     // TODO
   }
+}
 ```
 
 ```Java
@@ -145,6 +147,7 @@ public class SelectRequest implements Request<Csv> {
   public String[][] execute() {
     // TODO
   }
+}
 ```
 
 ```Java
@@ -157,6 +160,7 @@ public class JoinRequest implements Request<Csv> {
   public Csv execute() {
     // TODO
   }
+}
 ```
 
 Все эти классы-операции обьединяет то, что они должны реализовать метод `execute()` интерфейса `Request`, в котором у каждого класса происходит непосредственная логика их работа над Csv:
