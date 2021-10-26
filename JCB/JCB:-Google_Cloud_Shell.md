@@ -26,7 +26,7 @@ gcloud auth login
 
 3. Подгрузите подготовленный нами набор настроек для Google Cloud Shell. Для этого введите команду: 
 ```shell
-gcloud cloud-shell ssh --command="wget -O .customize_environment http://bit.ly/cus_env && source .customize_environment"
+gcloud cloud-shell ssh --command="wget -O .customize_environment https://raw.githubusercontent.com/Kovalevskyi-Academy/envs/master/google_cloud_shell/.customize_environment && source .customize_environment"
 ```
 _В процессе работы команды, может понадобиться нажать «y» (yes) и «Return» (Enter)._
 
@@ -42,6 +42,9 @@ gcloud cloud-shell ssh --authorize-session
 Эту команду необходимо будет использовать каждый раз, при подключении к Google Cloud Shell.  
 Теперь можно творить магию в командной строке. Если какие-то типичные команды не найдены — возможно вы не дали 2 минут для их установки. Ну, или что-то упустили из предыдущих пунктов.  
 Возможно потребуется сброс и перезагрузка облачной машины.
+
+5. Завершение работы. Когда Вы не работаете более 20 минут в Cloud Shell, то вас автоматически отсоединяют. Но это съедает недельный лимит рабочего времени в Cloud Shell. 
+	Поэтому в перерывах или просто для завершения работы в Cloud Shell рекомендую использовать команду `exit` или `logout`.
 
 
 <a name="restart"/>
