@@ -8,7 +8,7 @@
 
 ## Importantly
 
-- Zeus should be run in the root folder of the student's project, near your `pom.zml`.
+- Zeus should be run in the root folder of the student's project, near your `pom.xml`.
   **([EXAMPLE](detailManualsOfZeus/Zeus-images/zeus_root_folder.png))**
   
 - **In Google Cloud Shell, you have an alias — `zeus` =  `java -jar Zeus-XX.jar`**
