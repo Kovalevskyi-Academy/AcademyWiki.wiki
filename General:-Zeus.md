@@ -28,7 +28,7 @@
   The task can be completed in parts - it is not necessary to turn it in at once all day.
   You can even turn in only one point from your scoring card of the current day!
 
-`<ZEUS>` — Zeus JAR file, example **Zeus-48.jar**
+`<ZEUS>` — Zeus JAR file, example **Zeus-49.jar**
 
 `<KEY>` — any available key, example: **-h**, **-v**, **-d** or course key. Different keys apply to Zeus itself and to individual Zeus commands.
 
@@ -58,7 +58,7 @@ An alias for Zeus is registered in Google Cloud. Therefore, the command will be 
 * `update` - download the latest Zeus release
 
 > all commands have their own help menu, use key **-h** or **--help** to get help
-> example: `java -jar Zeus-48.jar pass -h`
+> example: `java -jar Zeus-49.jar pass -h`
 
 ## Detail about each command
 
@@ -74,34 +74,34 @@ An alias for Zeus is registered in Google Cloud. Therefore, the command will be 
 
 ### show Zeus help
 
-`java -jar Zeus-48.jar -h`Zeus
+`java -jar Zeus-49.jar -h`Zeus
 
 ### show Zeus checkstyle help
 
-`java -jar Zeus-48.jar style -h` - show HELP about check-style command
+`java -jar Zeus-49.jar style -h` - show HELP about check-style command
 
 ### run checkstyle
-`java -jar Zeus-48.jar style` — local run
+`java -jar Zeus-49.jar style` — local run
 `zeus style` — Google Cloud Shell run
 
 ### run tests
 
-* `java -jar Zeus-48.jar test jcb -w0 -d4` — run all tests of the week0 day4
-* `java -jar Zeus-48.jar test jcb -w0 -d4 -В` — run all tests of the week0 day4 in debug mode
-* `java -jar Zeus-48.jar test jcb -w0 -d4 -i0` — run only first test class of the week0 day4
-* `java -jar Zeus-48.jar test jcb -w0 -d4 -i1` — run only second test class of the week0 day4
+* `java -jar Zeus-49.jar test jcb -w0 -d4` — run all tests of the week0 day4
+* `java -jar Zeus-49.jar test jcb -w0 -d4 -В` — run all tests of the week0 day4 in debug mode
+* `java -jar Zeus-49.jar test jcb -w0 -d4 -i0` — run only first test class of the week0 day4
+* `java -jar Zeus-49.jar test jcb -w0 -d4 -i1` — run only second test class of the week0 day4
 
 > `jcb` — tells Zeus which course to run tests from.
 
-`java -jar Zeus-48.jar test jcb -w0 -d4 -i1 -v` — run only second test class of the week0 day4 **END** show extra-long error messages
+`java -jar Zeus-49.jar test jcb -w0 -d4 -i1 -v` — run only second test class of the week0 day4 **END** show extra-long error messages
 
 `zeus test jcb -w0 -d4 -i1 -v` — **the same, but in Google Cloud Shell**
 
 > `-v` — special kay for `test` command, more verbose
 
 ### run pass
-`java -jar Zeus-48.jar pass jcb` - starts a code style check for the entire project, and then starts testing the entire project
+`java -jar Zeus-49.jar pass jcb` - starts a code style check for the entire project, and then starts testing the entire project
 
-`java -jar Zeus-48.jar pass jcb -w0 -d4 -i0` - starts first checking the code style of the entire project, and then runs the tests specified: week0, day4, test class1
+`java -jar Zeus-49.jar pass jcb -w0 -d4 -i0` - starts first checking the code style of the entire project, and then runs the tests specified: week0, day4, test class1
 
 `zeus pass jcb -w0 -d4 -i0` - **the same, but in Google Cloud Shell**
