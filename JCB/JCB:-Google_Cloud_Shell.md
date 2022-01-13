@@ -38,8 +38,7 @@ _В процессе работы команды, может понадобит�
 gcloud cloud-shell ssh --authorize-session
 ```
 [[cloud_shell_images/start_session.png|alt=start_session.png]]
-В первый раз или сразу после сброса Google Cloud Shell:
-     
+В первый раз или сразу после сброса Google Cloud Shell: 
     - запуск удаленной рабочей среды займет пару минут. Не спешите, дайте облачному компьютеру установить все необходимые для работы штуки.
     - введите `mvn -v`. 
 
