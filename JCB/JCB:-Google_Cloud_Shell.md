@@ -13,8 +13,12 @@ _Это ваша среда, в которой нужно будет выпол�
 - на постоянной основе — только четвертый пункт.
 _________________________________________________
 1. Скачайте и установите Google Cloud SDK, который понадобится нам для доступа к удалённой машине. 
-   -   [Сслыка для Windows](https://dl.google.com/dl/cloudsdk/channels/rapid/GoogleCloudSDKInstaller.exe)
-   -   [Ссылка для WSL и других ОС](https://cloud.google.com/sdk/docs/install#deb)
+   -   Для Windows есть два подхода:
+        - [Windows installer](https://dl.google.com/dl/cloudsdk/channels/rapid/GoogleCloudSDKInstaller.exe)
+        - Установить Windows WSL и там уже установить Google Cloud SDK как в Linux
+   -   [Unix Like](https://cloud.google.com/sdk/docs/install#deb)
+
+   **Windows: все дальнейшие команды нужно выполнять или в Google Cloud SDK или в терминале Windows WSL.**
     
 
 2. Авторизуйтесь, в командной строке введите команду: 
