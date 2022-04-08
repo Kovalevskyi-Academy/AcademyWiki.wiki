@@ -44,7 +44,7 @@ gcloud cloud-shell ssh --authorize-session
 [[cloud_shell_images/start_session.png|alt=start_session.png]]
 В первый раз или сразу после сброса Google Cloud Shell: 
   - запуск удаленной рабочей среды займет пару минут. Не спешите, дайте облачному компьютеру установить все необходимые для работы штуки.
-  - если через **полторы минуты** после запуска команда `java -version` попрежнему не найдена — введите `mvn -v` и повторите `java -version`. 
+  - если через **полторы минуты** после запуска команда `java -version` по-прежнему не найдена — введите `mvn -v` и повторите `java -version`. 
 
 Команду `gcloud cloud-shell ssh --authorize-session` необходимо будет использовать каждый раз, при подключении к Google Cloud Shell.
   
