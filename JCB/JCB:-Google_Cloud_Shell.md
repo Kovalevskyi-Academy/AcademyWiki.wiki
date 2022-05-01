@@ -32,6 +32,7 @@ gcloud auth login
 ```shell
 gcloud cloud-shell ssh --command="wget -O .customize_environment https://bit.ly/cust_envi && source .customize_environment"
 ```
+Если вы никогда не пользовались сервисами Google Cloud Console, то в процессе выполнения этой команды придется сгенерировать SSH-ключи. Это просто — читайте буквы на экране, там много подсказак! ;)
 _В процессе работы команды, может понадобиться нажать «y» (yes) и «Return» (Enter)._
 
 Эта штука выведет много текста в консоль. А по завершению процесса будет мигать надпись: `©Kovalevskyi Academy`
