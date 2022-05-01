@@ -30,7 +30,7 @@ gcloud auth login
 
 3. **Подгрузите подготовленный нами набор настроек для Google Cloud Shell. Для этого введите команду:** 
 ```shell
-gcloud cloud-shell ssh --command="wget -O .customize_environment https://bit.ly/cust_envi && source .customize_environment"
+gcloud cloud-shell ssh --command="wget -O .customize_environment https://bit.ly/cust_envi && source .customize_environment" --authorize-session
 ```
 Если вы никогда не пользовались сервисами Google Cloud Console, то в процессе выполнения этой команды придется сгенерировать SSH-ключи. Это просто — читайте буквы на экране, там много подсказак! ;)
 _В процессе работы команды, может понадобиться нажать «y» (yes) и «Return» (Enter)._
