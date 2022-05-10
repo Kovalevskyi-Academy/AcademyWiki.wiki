@@ -57,6 +57,26 @@ gcloud cloud-shell ssh --authorize-session
 
 <a name="restart"/>
 
+## Проверка оставшегося времени работы в Cloud Shell
+Вкратце:  WEB-интерфейс Google Cloud Shell в информации о сессии показывает потраченное время и когда оно будет обновлено. 
+
+1. Открываем WEB-интерфейс Google Cloud Shell и если необходимо запускаем терминал в правом верхнем углу: 
+    - на картинке уже запущенный терминал
+
+![image](https://user-images.githubusercontent.com/22940573/167587825-6f8e137f-a57f-49ec-9b91-33f605770b08.png)
+
+2. Внизу справа находим кнопку информации о сессии 
+   - щелкаем по ней и дальше щелкаем Usage Quota
+
+[[https://user-images.githubusercontent.com/22940573/167585537-3e5653b3-e9a7-4098-921e-9223b868a9af.png]]
+
+3. На появившемся окне видим: 
+    - (1) Количество потраченных часов 
+    - (2) Дату, когда счетчик часов обновится
+
+[[https://user-images.githubusercontent.com/22940573/167586253-9689c4fd-4c1c-4420-a44a-86cdcad80ada.png]]
+
+
 ## Сброс и перезапуск облачной машины
 Вкратце: нужно очистить домашнюю директорию (home) от любых файлов и папок, а потом через WEB-интерфейс Google Cloud Shell перезапустить машину с параметром "нужно чистое состояние виртуальной машины".
 
@@ -71,7 +91,7 @@ gcloud cloud-shell ssh --authorize-session
     - `exit` — покидаем сессию 
        
 	   [[cloud_shell_images/exit.png|alt=exit.png]]
-2. Идем в браузер и находим сайт Google Cloud Shell. Через поисковик это неплохо выходит. Или через Google Cloud Console. В любом случае нас интересует следующий значек:
+2. Идем в браузер и находим сайт Google Cloud Shell. Через поисковик это неплохо выходит. Или через Google Cloud Console. В любом случае нас интересует следующий значок:
     
 	[[cloud_shell_images/shell_icon.png|alt=shell_icon.png]]
 4. Нажимаем три вертикальные точки —> Restart —> 
