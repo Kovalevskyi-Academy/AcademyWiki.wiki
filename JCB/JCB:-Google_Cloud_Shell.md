@@ -14,7 +14,7 @@ _Это ваша среда, в которой нужно будет выпол�
 _________________________________________________
 1. **Скачайте и установите Google Cloud SDK, который понадобится нам для доступа к удалённой машине.** 
    -   Для Windows есть [Windows installer](https://dl.google.com/dl/cloudsdk/channels/rapid/GoogleCloudSDKInstaller.exe).
-       **Windows: все дальнейшие команды нужно выполнять или в Google Cloud SDK!**
+       **Windows: все дальнейшие команды нужно выполнять в Google Cloud SDK!**
    -   [Unix Like](https://cloud.google.com/sdk/docs/install#deb)
     
 
