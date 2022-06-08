@@ -46,7 +46,7 @@ gcloud cloud-shell ssh --authorize-session
 
 Команду `gcloud cloud-shell ssh --authorize-session` необходимо будет использовать каждый раз, при подключении к Google Cloud Shell.
   
-
+- ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) `#f03c15`
 5. ![red](https://via.placeholder.com/15/f03c15/000000?text=+) **Завершение работы.**
     
     Google ограничивает время работы в Cloud Shell на протяжении недели. Чтобы не исчерпать лимит времени **ВСЕГДА** используйте команду `exit` когда собираетесь отойти на пару минуток или погрузится в чтение теории. **ВСЕГДА**
