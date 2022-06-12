@@ -87,7 +87,8 @@ An alias for Zeus is registered in Google Cloud. Therefore, the command will be 
 ### run tests
 
 * `java -jar Zeus-49.jar test jcb -w0 -d4` — run all tests of the week0 day4
-* `java -jar Zeus-49.jar test jcb -w0 -d4 --debug` — run all tests of the week0 day4 in debug mode
+* `java -jar Zeus-49.jar test jcb -w0 -d4 --debug` — run all tests of the week0 day4 in debug mode 
+* `java -jar Zeus-49.jar test jcb -w0 -d4 -v` — run all tests of the week0 day4 with long error's stack trace
 * `java -jar Zeus-49.jar test jcb -w0 -d4 -i0` — run only first test class of the week0 day4
 * `java -jar Zeus-49.jar test jcb -w0 -d4 -i1` — run only second test class of the week0 day4
 
