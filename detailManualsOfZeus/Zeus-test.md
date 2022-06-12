@@ -4,13 +4,12 @@
 
 `test -h` - show help of usage
 
-> X - specify number of: week, day, test class (last — optional)
 
-* `key` - course key **_(required)_** (jcb, jdd, ...)
-* `-w`,`--week=<week>` - week number
-* `-d`,`--day=<day>` - day number
-* `-i`,`--id=<id>` - container id
-* `-e`,`--error` - show only errors
-* `-db`,`--debug` - show std out/error prints and time of each test
-* `-v`,`--verbose` - show extra long error messages
+* `key` - course key **_(required)_** (jcb, jdd, ...)  **required**
+* `-w`,`--week=<week>` - week number **required**
+* `-d`,`--day=<day>` - day number **required**
+* `-i`,`--id=<id>` - container id  **optional**
+* `-e`,`--error` - show only errors  **optional**
+* `-db`,`--debug` - show std out/error prints and time of each test  **optional**
+* `-v`,`--verbose` - show extra long error messages  **optional**
 * `-h`,`--help` - show help
