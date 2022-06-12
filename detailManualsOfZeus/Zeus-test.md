@@ -1,6 +1,6 @@
 ## test
 
-`test key -wX -dX -iX -e -D -v` - run test containers
+`test key -w0 -d4 -i1 -e -db -v` - run test containers
 
 `test -h` - show help of usage
 
