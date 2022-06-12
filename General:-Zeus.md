@@ -38,7 +38,7 @@
 
 `java -jar <ZEUS> <KEY>... <COMMAND> <KEY>...`
 
-### Google cloud run Zeus
+### Google Cloud Shell run Zeus
 An alias for Zeus is registered in Google Cloud. Therefore, the command will be like this:
 `zeus <KEY>... <COMMAND> <KEY>...`
 
