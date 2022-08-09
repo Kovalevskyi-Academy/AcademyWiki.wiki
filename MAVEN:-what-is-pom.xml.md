@@ -103,12 +103,16 @@ pom-файлы могут быть родителями и наследника�
     This is super-dupper program/freamwor/applet for something
   </description>
 
-  <propertis>
-    <!--    Нам вдруг понадобился Maven именно версии 3.0-->
-    <mavenVersion>3.0</mavenVersion>
-<!-- Создадим переменную, которую можно будет переиспользовать:-->
+  <properties>
+    <!-- Создадим переменную, которую можно будет переиспользовать:-->
     <java.version>17</java.version>
-  </propertis>
+    <!-- Задаем кодировку чтобы не сыпались warnings в зависимости от системы:-->
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding> <!-- Кодировка исходников-->
+    <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding> <!-- Кодировка bytecode-файлов-->
+    <!--Используем свою переменную. Задаем версию java для исходников и для bytecode-файлов-->
+    <maven.compiler.target>${java.version}</maven.compiler.target>
+    <maven.compiler.source>${java.version}</maven.compiler.source>
+  </properties>
 </project>
 ```
 
