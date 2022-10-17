@@ -10,6 +10,7 @@
 
 ## Java - AWJ
 Введение в анализ сложности алгоритмов:
+ * [Оценка сложности алгоритмов - видеолекция](https://www.youtube.com/watch?v=ZRdOb4yR0kk)
  * [(часть 1)](https://habr.com/ru/post/196560/)
  * [(часть 2)](https://habr.com/ru/post/195482/)
  * [(часть 3)](https://habr.com/ru/post/195996/)
