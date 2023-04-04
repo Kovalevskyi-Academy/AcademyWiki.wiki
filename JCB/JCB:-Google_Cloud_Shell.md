@@ -104,4 +104,4 @@ gcloud cloud-shell ssh --authorize-session
 	[[cloud_shell_images/reboot.png|alt=reboot.png]]
 
 
-6. Ждем три минуты, а потом _**повторяем с 3 по 4 пункты подключения**_.
+6. Гуляем примерно пол часика, а потом _**повторяем с 3 по 4 пункты подключения**_.
