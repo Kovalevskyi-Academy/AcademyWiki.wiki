@@ -146,10 +146,10 @@ Maven.
     This is super-dupper program/freamwor/applet for something
   </description>
 
-  <propertis>
+  <properties>
     <!--    Нам вдруг понадобился Maven именно версии 3.0-->
     <mavenVersion>3.0</mavenVersion>
-  </propertis>
+  </properties>
 
   <build>
     <plugins>
@@ -198,10 +198,10 @@ Maven.
     This is super-dupper program/freamwor/applet for something
   </description>
 
-  <propertis>
+  <properties>
     <!--    Нам вдруг понадобился Maven именно версии 3.0-->
     <mavenVersion>3.0</mavenVersion>
-  </propertis>
+  </properties>
 
   <build>
     <plugins>
